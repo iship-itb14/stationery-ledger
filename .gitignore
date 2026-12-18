@@ -1,4 +1,5 @@
 *.jsonl
 __pycache__/
+.pytest_cache/
 .DS_Store
 data/clean_products.csv
